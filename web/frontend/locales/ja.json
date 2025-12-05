@@ -1,0 +1,38 @@
+{
+  "HomePage": {
+    "heading": "Shopifyアプリの作成おめでとうございます 🎉",
+    "learnMore": "<ShopifyTutorialLink>こちらのShopifyチュートリアル</ShopifyTutorialLink>でアプリ開発についてさらに詳しく学べます 📚",
+    "startPopulatingYourApp": "準備は完了です。サンプル商品を追加して、ストア上での表示や動作を確認してみましょう。",
+    "title": "アプリ名",
+    "trophyAltText": "Shopifyアプリの作成おめでとうございます",
+    "yourAppIsReadyToExplore": "アプリの準備が完了しました。<PolarisLink>Polarisデザインシステム</PolarisLink>、<AdminApiLink>Shopify Admin API</AdminApiLink>、<AppBridgeLink>App Bridge</AppBridgeLink> など、開発に必要なUIライブラリやコンポーネントがすべて含まれています。"
+  },
+  "NavigationMenu": {
+    "pageName": "ページ名"
+  },
+  "NotFound": {
+    "description": "URLをご確認のうえ、再度お試しください。もしくは、検索バーからお探しの内容を見つけることができます。",
+    "heading": "このアドレスにはページが存在しません"
+  },
+  "PageName": {
+    "body": "本文",
+    "heading": "見出し",
+    "primaryAction": "メインアクション",
+    "secondaryAction": "サブアクション",
+    "title": "ページ名"
+  },
+  "ProductsCard": {
+    "description": "サンプル商品は、デフォルトのタイトルと価格で作成されます。不要になった場合はいつでも削除できます。",
+    "errorCreatingProductsToast": "商品の作成中にエラーが発生しました",
+    "populateProductsButton": {
+      "one": "{{count}}件の商品を追加",
+      "other": "{{count}}件の商品を追加"
+    },
+    "productsCreatedToast": {
+      "one": "{{count}}件の商品を作成しました！",
+      "other": "{{count}}件の商品を作成しました！"
+    },
+    "title": "商品カウンター",
+    "totalProductsHeading": "商品合計数"
+  }
+}
